@@ -1,0 +1,79 @@
+.step-card {
+  position: relative;
+  padding: 0 26px 0 0;
+}
+
+.step-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 47px;
+}
+
+.step-number {
+  color: #74819a;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+
+.step-icon {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  place-items: center;
+  border: 1px solid rgba(117, 153, 255, 0.2);
+  border-radius: 10px;
+  background: rgba(77, 112, 201, 0.11);
+  color: #92aeff;
+}
+
+.step-card h3 {
+  margin: 20px 0 0;
+  color: #e5ecfa;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.step-card p {
+  max-width: 270px;
+  margin: 9px 0 0;
+  color: #909db3;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 640px) {
+  .step-card {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    column-gap: 13px;
+    padding: 0;
+  }
+
+  .step-card-heading {
+    grid-row: span 2;
+    min-height: 0;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .step-number {
+    display: none;
+  }
+
+  .step-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .step-card h3 {
+    margin: 1px 0 0;
+  }
+
+  .step-card p {
+    max-width: none;
+    margin-top: 6px;
+  }
+}

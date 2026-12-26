@@ -1,0 +1,11 @@
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.env
+.env.*
+!.env.example
+.github/modernize/.runtime/
+.github/modernize/.memory/
+*.log
+.DS_Store

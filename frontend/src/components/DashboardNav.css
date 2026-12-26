@@ -1,0 +1,88 @@
+.dashboard-nav {
+  height: 68px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 0 38px;
+  border-bottom: 1px solid rgba(99, 141, 255, 0.12);
+  background: rgba(5, 9, 24, 0.94);
+  backdrop-filter: blur(18px);
+  position: relative;
+  z-index: 10;
+}
+
+.dashboard-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.dashboard-brand-mark {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(112, 163, 255, 0.38);
+  border-radius: 8px;
+  color: #70a3ff;
+  background: rgba(57, 127, 245, 0.12);
+}
+
+.dashboard-nav-links { display: flex; align-items: center; gap: 30px; }
+.dashboard-nav-links a { color: #8e99af; font-size: 13px; font-weight: 650; transition: color 160ms ease; }
+.dashboard-nav-links a:hover,
+.dashboard-nav-links a.is-active { color: #eef3ff; }
+
+.dashboard-nav-actions,
+.dashboard-user-chip { display: flex; align-items: center; }
+.dashboard-nav-actions { justify-self: end; gap: 10px; }
+.dashboard-user-chip { gap: 9px; margin-right: 2px; }
+
+.dashboard-avatar {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(102, 228, 255, 0.22);
+  border-radius: 50%;
+  color: #c8efff;
+  background: #17243d;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.dashboard-user-name { color: #dce4f3; font-size: 12px; font-weight: 650; }
+
+.dashboard-icon-button,
+.dashboard-logout {
+  height: 34px;
+  border: 1px solid rgba(159, 181, 220, 0.14);
+  border-radius: 8px;
+  color: #b5bfd2;
+  background: rgba(14, 21, 36, 0.82);
+  cursor: pointer;
+}
+
+.dashboard-icon-button {
+  width: 34px;
+  display: grid;
+  place-items: center;
+  color: #70a3ff;
+  font-size: 7px;
+}
+
+.dashboard-logout { padding: 0 12px; font-size: 12px; font-weight: 700; }
+.dashboard-logout:hover,
+.dashboard-icon-button:hover { border-color: rgba(112, 163, 255, 0.38); color: #fff; }
+
+@media (max-width: 760px) {
+  .dashboard-nav { grid-template-columns: 1fr auto; height: 64px; padding: 0 18px; }
+  .dashboard-nav-links { display: none; }
+  .dashboard-user-name,
+  .dashboard-icon-button { display: none; }
+}

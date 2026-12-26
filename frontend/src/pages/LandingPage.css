@@ -1,0 +1,342 @@
+.landing-page {
+  min-height: 100vh;
+  color: #eef3ff;
+  background: #050918;
+  overflow: hidden;
+}
+
+.landing-nav {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 38px;
+  border-bottom: 1px solid rgba(99,141,255,.08);
+  background: rgba(5,9,24,.96);
+  position: relative;
+  z-index: 20;
+}
+
+.landing-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.landing-brand svg {
+  width: 27px;
+  height: 27px;
+  fill: none;
+  stroke: #5a92ff;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+}
+
+.landing-nav nav {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.landing-nav nav a:not(.landing-start-small) { color: #d8deef; }
+.landing-start-small {
+  border-radius: 7px;
+  padding: 11px 17px;
+  color: white;
+  background: #397ff5;
+  box-shadow: 0 8px 24px rgba(57,127,245,.24);
+}
+
+.landing-hero {
+  position: relative;
+  min-height: 690px;
+  display: grid;
+  place-items: center;
+  border-bottom: 1px solid rgba(99,141,255,.08);
+  background:
+    radial-gradient(ellipse at 50% 52%, rgba(24,79,190,.25), transparent 42%),
+    linear-gradient(180deg, #080d1d 0%, #0b1730 60%, #050918 100%);
+}
+
+.landing-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(98,128,214,.105) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(98,128,214,.105) 1px, transparent 1px);
+  background-size: 58px 58px;
+  mask-image: linear-gradient(to bottom, transparent 0, #000 10%, #000 84%, transparent 100%);
+  opacity: .48;
+}
+
+.hero-glow {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  filter: blur(55px);
+  opacity: .13;
+  pointer-events: none;
+}
+
+.hero-glow-left { left: 0; background: #7f4dff; }
+.hero-glow-right { right: 0; background: #177cff; }
+
+.landing-hero-content {
+  position: relative;
+  width: min(900px, calc(100% - 40px));
+  text-align: center;
+  z-index: 2;
+  transform: translateY(-8px);
+}
+
+.landing-hero h1 {
+  margin: 0;
+  color: #7187ff;
+  font-size: clamp(50px, 5.3vw, 76px);
+  line-height: .87;
+  letter-spacing: -.045em;
+  text-shadow: 0 0 30px rgba(83,95,255,.16);
+}
+
+.landing-hero h2 {
+  margin: 38px 0 18px;
+  color: #f5f7ff;
+  font-size: clamp(34px, 3.7vw, 54px);
+  letter-spacing: -.035em;
+}
+
+.landing-hero h2 span { color: #72a0ff; }
+
+.landing-hero-content p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #bdc8d9;
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.landing-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 48px;
+}
+
+.landing-actions a,
+.landing-cta a,
+.pricing-card > a {
+  min-height: 58px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.landing-primary {
+  min-width: 165px;
+  gap: 13px;
+  color: white;
+  background: #397ff5;
+}
+
+.landing-primary b { font-size: 21px; font-weight: 400; }
+
+.landing-secondary {
+  min-width: 210px;
+  gap: 9px;
+  border: 1px solid rgba(159,181,220,.16);
+  color: #eef3ff;
+  background: rgba(13,19,39,.72);
+}
+
+.github-mark { font-size: 20px; }
+
+.landing-feature-band {
+  position: relative;
+  padding: 0 18px 75px;
+  background:
+    linear-gradient(rgba(98,128,214,.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(98,128,214,.075) 1px, transparent 1px),
+    #050918;
+  background-size: 58px 58px;
+}
+
+.landing-feature-grid {
+  width: min(1720px, 100%);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  margin: 0 auto;
+  padding: 28px 0 42px;
+}
+
+.landing-feature-grid article {
+  min-height: 170px;
+  padding: 30px 34px;
+  border: 1px solid rgba(117,143,205,.14);
+  background: rgba(10,16,31,.54);
+}
+
+.landing-feature-grid svg {
+  width: 48px;
+  height: 48px;
+  fill: none;
+  stroke: #70a3ff;
+  stroke-width: 1.55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.landing-feature-grid h3 { margin: 20px 0 11px; font-size: 21px; }
+.landing-feature-grid p { margin: 0; color: #929db1; font-size: 15px; line-height: 1.55; }
+
+.landing-code-window {
+  width: min(980px, calc(100% - 36px));
+  min-height: 470px;
+  margin: 15px auto 0;
+  border: 1px solid rgba(100,112,145,.2);
+  border-radius: 10px;
+  background: #171315;
+  box-shadow: 0 24px 70px rgba(0,0,0,.48);
+  overflow: hidden;
+}
+
+.code-dots {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 24px;
+}
+
+.code-dots i { width: 13px; height: 13px; border-radius: 50%; background: #ef5e64; }
+.code-dots i:nth-child(2) { background: #dfa92d; }
+.code-dots i:nth-child(3) { background: #2bb950; }
+
+.landing-code-window pre {
+  margin: 0;
+  padding: 12px 28px 50px;
+  color: #c6cbda;
+  font: 17px/1.65 "Cascadia Code", monospace;
+  white-space: pre-wrap;
+}
+
+.landing-code-window code b { color: #d5a4ff; font-weight: 400; }
+.landing-code-window code em { color: #69d68b; font-style: normal; }
+
+.landing-pricing {
+  min-height: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 70px 24px 90px;
+  background:
+    linear-gradient(rgba(98,128,214,.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(98,128,214,.075) 1px, transparent 1px),
+    #090c18;
+  background-size: 58px 58px;
+}
+
+.landing-pricing h2 {
+  margin: 0 0 58px;
+  color: #75a3ff;
+  font-size: 44px;
+  letter-spacing: -.04em;
+}
+
+.pricing-card {
+  width: min(590px, 100%);
+  border: 1px solid rgba(117,143,205,.14);
+  border-radius: 7px;
+  padding: 50px 48px 44px;
+  background: rgba(13,14,24,.94);
+  text-align: center;
+  box-shadow: 0 35px 90px rgba(0,0,0,.22);
+}
+
+.pricing-card h3 { margin: 0 0 18px; font-size: 30px; }
+.pricing-card > p { margin: 0; color: #9aa3b6; font-size: 17px; }
+.pricing-value { margin: 30px 0 38px; color: #7f9cff; font-size: 46px; font-weight: 800; }
+.pricing-value span { color: #8d95aa; font-size: 16px; font-weight: 500; }
+
+.pricing-card ul {
+  display: grid;
+  gap: 26px;
+  margin: 0 0 50px;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+  font-size: 16px;
+}
+
+.pricing-card li::before { content: "✓"; margin-right: 18px; color: #397ff5; font-weight: 800; }
+
+.pricing-card > a {
+  width: 100%;
+  color: white;
+  background: #397ff5;
+}
+
+.landing-cta {
+  min-height: 370px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 24px;
+  background:
+    linear-gradient(rgba(98,128,214,.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(98,128,214,.075) 1px, transparent 1px),
+    #080d20;
+  background-size: 58px 58px;
+  text-align: center;
+}
+
+.landing-cta h2 { margin: 0 0 24px; font-size: 44px; letter-spacing: -.04em; }
+.landing-cta p { margin: 0 0 36px; color: #b7bfd0; font-size: 18px; }
+.landing-cta a { min-width: 220px; background: #397ff5; color: white; }
+
+.landing-footer {
+  height: 92px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  padding: 0 38px;
+  border-top: 1px solid rgba(99,141,255,.12);
+  background: #050918;
+}
+
+.footer-brand { font-size: 17px; }
+.footer-brand svg { width: 24px; height: 24px; }
+.landing-footer p { text-align: center; color: #c8cede; }
+.heart { color: #ff5268; }
+.landing-footer small { color: #7f899c; text-align: right; }
+
+@media (max-width: 760px) {
+  .landing-nav { height: 64px; padding: 0 18px; }
+  .landing-nav nav { gap: 14px; }
+  .landing-nav nav a:not(.landing-start-small) { display: none; }
+  .landing-hero { min-height: 640px; }
+  .landing-hero h1 { font-size: 43px; line-height: .95; }
+  .landing-hero h2 { margin-top: 28px; font-size: 31px; }
+  .landing-hero-content p { font-size: 16px; }
+  .landing-actions { flex-direction: column; align-items: stretch; }
+  .landing-actions a { width: 100%; }
+  .landing-feature-grid { grid-template-columns: 1fr; }
+  .landing-feature-grid article { min-height: auto; }
+  .landing-code-window { min-height: 390px; }
+  .landing-code-window pre { font-size: 13px; }
+  .landing-pricing h2,
+  .landing-cta h2 { font-size: 36px; }
+  .pricing-card { padding-inline: 28px; }
+  .landing-footer { height: auto; grid-template-columns: 1fr; gap: 12px; padding: 28px; text-align: center; }
+  .landing-footer .footer-brand { justify-self: center; }
+  .landing-footer p { margin: 0; }
+  .landing-footer small { text-align: center; }
+}
